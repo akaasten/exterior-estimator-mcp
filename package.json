@@ -1,0 +1,57 @@
+{
+  "name": "exterior-estimator-mcp",
+  "version": "1.0.0",
+  "description": "Model Context Protocol (MCP) server for US exterior home improvement estimates: asphalt driveway tonnage & cost, heat pump BTU/tonnage sizing & cost, and concrete slab or gravel volume with 50-state regional cost multipliers.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "exterior-estimator-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && tsc -p tsconfig.test.json && node --test dist-test/test/*.test.js",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "exterior-estimator",
+    "asphalt-calculator",
+    "driveway-cost",
+    "heat-pump-sizing",
+    "hvac-load",
+    "btu-calculator",
+    "concrete-calculator",
+    "gravel-calculator",
+    "construction-estimator",
+    "home-improvement",
+    "regional-cost-index"
+  ],
+  "author": "ExteriorEstimator.com",
+  "license": "MIT",
+  "homepage": "https://exteriorestimator.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/akaasten/exterior-estimator-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/akaasten/exterior-estimator-mcp/issues"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
